@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:02:05+00:00",
+  "updatedAt": "2026-11-28T14:04:16+00:00",
   "status": "ok",
   "source": "MPK Łódź",
   "items": [
@@ -9,6 +9,16 @@
       ],
       "message": "Z powodu prac drogowych na skrzyżowaniu Sienkiewicza/Wigury i brakiem możliwości skrętu  w prawo w ulicę Wigury autobusy skierowano objazdem.",
       "update": "Linia 77 skierowana objazdem od skrzyżowania Sienkiewicza/Wigury przez Sienkiewicza, Piłsudskiego, Kilińskiego na swoja trasę. Przepraszamy za utrudnienia",
+      "url": "https://www.mpk.lodz.pl/rozklady/utrudnienia.jsp"
+    },
+    {
+      "lines": [
+        "83",
+        "86",
+        "72A"
+      ],
+      "message": "W związku z realizacją zdjęć do serialu „Na Wolności” na podstawie decyzji Zarządu Dróg i Transportu w dniu 28 listopada (sobota) 2026 roku zmianie w trybie awaryjnym(bez zmiany rozkładów jazdy) ulegną trasy linii: 72A/B, 83, 86",
+      "update": "Autobusy linii 72AB, 83, 86 kierowane objazdem. szczegóły w linku",
       "url": "https://www.mpk.lodz.pl/rozklady/utrudnienia.jsp"
     }
   ]
