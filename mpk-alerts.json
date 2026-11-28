@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T14:52:39+00:00",
+  "updatedAt": "2026-11-28T15:33:09+00:00",
   "status": "ok",
   "source": "MPK Łódź",
   "items": [
@@ -9,6 +9,16 @@
       ],
       "message": "Z powodu prac drogowych na skrzyżowaniu Sienkiewicza/Wigury i brakiem możliwości skrętu  w prawo w ulicę Wigury autobusy skierowano objazdem.",
       "update": "Linia 77 skierowana objazdem od skrzyżowania Sienkiewicza/Wigury przez Sienkiewicza, Piłsudskiego, Kilińskiego na swoja trasę. Przepraszamy za utrudnienia",
+      "url": "https://www.mpk.lodz.pl/rozklady/utrudnienia.jsp"
+    },
+    {
+      "lines": [
+        "8",
+        "13",
+        "16"
+      ],
+      "message": "Zatrzymanie ruchu tramwajów na al.Włókniarzy przy al. 1 Maja w kierunku do ul.Legionów - przyczyna techniczna .",
+      "update": "Przewidywany czas zatrzymania - 15 min. Przepraszamy za utrudnienia.",
       "url": "https://www.mpk.lodz.pl/rozklady/utrudnienia.jsp"
     },
     {
