@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:33:09+00:00",
+  "updatedAt": "2026-11-28T16:25:19+00:00",
   "status": "ok",
   "source": "MPK Łódź",
   "items": [
@@ -13,11 +13,10 @@
     },
     {
       "lines": [
-        "8",
         "13",
         "16"
       ],
-      "message": "Zatrzymanie ruchu tramwajów na al.Włókniarzy przy al. 1 Maja w kierunku do ul.Legionów - przyczyna techniczna .",
+      "message": "Zatrzymanie ruchu tramwajów na ul.Niższa za ul.Broniewskiego w kierunku do ul.Śląskiej - przyczyna techniczn a .",
       "update": "Przewidywany czas zatrzymania - 15 min. Przepraszamy za utrudnienia.",
       "url": "https://www.mpk.lodz.pl/rozklady/utrudnienia.jsp"
     },
