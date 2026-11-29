@@ -1,8 +1,20 @@
 {
-  "updatedAt": "2026-11-29T05:29:10+00:00",
+  "updatedAt": "2026-11-29T06:23:47+00:00",
   "status": "ok",
   "source": "MPK Łódź",
   "items": [
+    {
+      "lines": [
+        "2",
+        "4",
+        "13",
+        "14",
+        "16"
+      ],
+      "message": "Zatrzymanie ruchu tramwajów na ul. Rydza Śmigłego przy ul.Dąbrowskiego . Przyczyna techniczna.",
+      "update": "Tramwaje  kierowane objazdem. Linia 4,13,14 od Rydza Śmigłego- Przybyszewskiego przez Przybyszewskiego a pętle cm.Zarzew. Linia 2,16 trasa skrócona do pl.Niepodległości. Uruchomion",
+      "url": "https://www.mpk.lodz.pl/rozklady/utrudnienia.jsp"
+    },
     {
       "lines": [
         "77"
